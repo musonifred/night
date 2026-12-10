@@ -1,3 +1,4 @@
 {
 name: "Sunrise Bakery",
+tagline: "Fresh bread every morning",
 }
