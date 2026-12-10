@@ -1,0 +1,4 @@
+{
+background: "cream",
+textColor: "brown",
+}
