@@ -2,5 +2,4 @@
 name: "Sunrise Bakery",
 tagline: "Fresh bread and pasteries every morning",
 opensAt: "07:00",
-openHours: "24/7",
 }
