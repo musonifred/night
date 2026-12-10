@@ -3,4 +3,5 @@ baguette: 900,
 croissant: 1200,
 cake: 15000,
 donut: 500,
+pancakes: 1000,
 }
