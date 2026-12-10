@@ -1,7 +1,4 @@
-{
-baguette: 900,
-croissant: 1200,
-cake: 15000,
-donut: 500,
-pancakes: 1000,
-}
+Raise cake price to 16000 RWF
+
+Flour and butter now cost the bakery more.
+Grace approved the new cake price.
